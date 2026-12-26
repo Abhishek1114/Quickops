@@ -2,6 +2,10 @@
 
 A small Next.js + TypeScript operations queue with a local SQLite database and deterministic capacity-aware assignment.
 
+## Demo
+
+- [Watch Demo](https://drive.google.com/file/d/1y0LuGUXuI9xUxJiT5yKbLq-m6GkrNzeE/view?usp=sharing)
+
 ## Requirements
 
 - Node.js 20+
